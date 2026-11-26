@@ -1,0 +1,11 @@
+﻿using System;
+
+// Token: 0x0200064F RID: 1615
+public sealed class GClass766 : GClass764
+{
+	// Token: 0x0600315F RID: 12639 RVA: 0x00025395 File Offset: 0x00023595
+	protected override void _000E_2006_2002_2007_2005_2007_2005_2002_2006_2005_2006()
+	{
+		this._000F_2001_2002_2005_2004_2000_2002_2002_2007_2008_2005_2003_2000_2007();
+	}
+}
